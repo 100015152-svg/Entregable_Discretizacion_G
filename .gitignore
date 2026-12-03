@@ -1,0 +1,21 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+.DS_Store
+.quarto/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Visual Studio
+.vs/
+Entregable_Discretizacion_G/Entregable_Discretizacion_G.slnx
+
+# Generated results and optional local dataset
+outputs/
+data/winequality-red.csv
