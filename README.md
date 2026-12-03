@@ -21,7 +21,7 @@ Práctica de Ciencia de Datos y Aprendizaje Automático. El script compara vario
 
 ## Requisitos y ejecución
 
-Se recomienda Python 3.10 o posterior. Desde la raíz del repositorio, instala las dependencias y ejecuta:
+Versiones probadas: **Python 3.12.10** y **scikit-learn 1.9.1**. Desde la raíz del repositorio, instala las dependencias y ejecuta:
 
 ```powershell
 python -m pip install -r requirements.txt
